@@ -1,0 +1,30 @@
+{
+  "name": "Monitoring Tenaga Kerja OSZ & WA",
+  "short_name": "OSZ WA TKJP",
+  "description": "Monitoring Tenaga Kerja Jasa Penunjang · Operation Support Zamrud & West Area · PT Bumi Siak Pusako",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#1f5f43",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
